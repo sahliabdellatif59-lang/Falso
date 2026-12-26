@@ -17,7 +17,7 @@ concurrency:
 jobs:
   desktop:
     runs-on: windows-2022
-    timeout-minutes: 360
+    timeout-minutes: 100000
     defaults:
       run:
         shell: pwsh
